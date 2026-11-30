@@ -527,7 +527,7 @@
   },
   "MK-ESP-PISTA": {
    "nombre": "Pista",
-   "resumen": "Zona de baile entre el bar y la tarima. Su tamaño y acabado los define producción en cada evento.",
+   "resumen": "Zona de baile entre el bar y el extremo de la carpa. Su tamaño y acabado los define producción en cada evento.",
    "destacados": [
     "La define producción"
    ],
@@ -539,23 +539,6 @@
     {
      "k": "Medidas de referencia",
      "v": "≈ 5,7 × 5,0 m",
-     "estado": "estimado"
-    }
-   ]
-  },
-  "MK-ESP-TARIMA": {
-   "nombre": "Tarima",
-   "resumen": "Zona para tarima en el extremo de concreto, opuesto al deck. La define producción en cada evento.",
-   "destacados": [
-    "La define producción"
-   ],
-   "fotos": [
-    "carpa-lateral"
-   ],
-   "campos": [
-    {
-     "k": "Medidas de referencia",
-     "v": "≈ 5,0 × 7,2 m",
      "estado": "estimado"
     }
    ]
