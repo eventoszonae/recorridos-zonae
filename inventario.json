@@ -1,0 +1,661 @@
+{
+ "_leeme": "Fichas por TIPO de objeto y por espacio. Cambiar un dato aquí NO requiere tocar el modelo 3D. estado: confirmado | estimado | pendiente",
+ "nota_fotos": "Fotos de eventos reales en Marrakech. La decoración, la mantelería y las flores no están incluidas.",
+ "venue": {
+  "nombre": "Marrakech",
+  "descripcion": "Carpa tipo velero con cuatro mástiles y vidrieras en todo el perímetro, junto a un deck de cóctel bajo pérgola de eucalipto con vista al lago.",
+  "fotos": [
+   "carpa-noche",
+   "mesas-dia",
+   "coctel-lago",
+   "ceremonia-2",
+   "salon-noche",
+   "carpa-lateral"
+  ],
+  "campos": [
+   {
+    "k": "Capacidad",
+    "v": "Hasta 200 personas",
+    "estado": "confirmado"
+   },
+   {
+    "k": "Mobiliario incluido",
+    "v": "Para 200 personas",
+    "estado": "confirmado"
+   },
+   {
+    "k": "Área de la locación",
+    "v": "540 m²",
+    "estado": "confirmado"
+   },
+   {
+    "k": "Área del deck",
+    "v": "300 m²",
+    "estado": "confirmado"
+   }
+  ],
+  "incluye": [
+   "Mobiliario para 200 personas (16 mesas de 10, 6 mesas de 8, 200 sillas)",
+   "Bar redondo",
+   "Mesa decorativa",
+   "5 mesas cocteleras altas con 20 sillas (mismo modelo de Green House)",
+   "Deck de cóctel bajo pérgola"
+  ],
+  "no_incluye": null,
+  "horarios": [],
+  "contacto": null
+ },
+ "tipos": {
+  "mesa_rustica_10": {
+   "nombre": "Mesa rústica de 10 puestos",
+   "categoria": "Mobiliario",
+   "descripcion": "Mesa de tablones de madera con patas en A y travesaño.",
+   "campos": [
+    {
+     "k": "Medidas (L × A × H)",
+     "v": "2,60 × 0,95 × 0,75 m",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Capacidad",
+     "v": "10 personas",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Cantidad disponible",
+     "v": "16",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Material",
+     "v": "Madera (tablones)",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico con las medidas de la ficha; patas según las fotos",
+   "fotos": [
+    "mesas-dia",
+    "mesa-rustica",
+    "mesas-noche",
+    "salon-dia"
+   ]
+  },
+  "mesa_rustica_8": {
+   "nombre": "Mesa rústica de 8 puestos",
+   "categoria": "Mobiliario",
+   "descripcion": "Misma línea de la mesa de 10, en largo de 2 m.",
+   "campos": [
+    {
+     "k": "Medidas (L × A × H)",
+     "v": "2,00 × 0,95 × 0,75 m",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Capacidad",
+     "v": "8 personas",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Cantidad disponible",
+     "v": "6",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico con las medidas de la ficha",
+   "fotos": [
+    "mesas-dia",
+    "salon-noche"
+   ]
+  },
+  "silla_rayas": {
+   "nombre": "Silla Rayas en olmo",
+   "categoria": "Mobiliario",
+   "descripcion": "Silla de madera de olmo con respaldo de barrotes y cojín crudo amarrado.",
+   "campos": [
+    {
+     "k": "Medidas (alto × largo × ancho)",
+     "v": "84 × 44 × 40 cm",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Cantidad disponible",
+     "v": "200",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Material",
+     "v": "Madera de olmo, cojín en tela cruda",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico con las medidas de la ficha",
+   "fotos": [
+    "silla-rayas",
+    "mesas-dia",
+    "mesas-noche"
+   ]
+  },
+  "bar_redondo": {
+   "nombre": "Bar redondo",
+   "categoria": "Mobiliario",
+   "descripcion": "Barra circular de malla metálica con cubierta de madera. En los eventos producción suele vestirla con follaje. Se puede montar en el salón o en el cóctel.",
+   "campos": [
+    {
+     "k": "Diámetro",
+     "v": "4 m",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Fondo de la barra",
+     "v": "0,50 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Alto",
+     "v": "1,20 m",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Cantidad",
+     "v": "1",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Ubicación",
+     "v": "Salón (centro) o cóctel (bajo la pérgola)",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico; malla y cubierta según la foto",
+   "fotos": [
+    "bar-coctel",
+    "bar-salon",
+    "bar-redondo"
+   ]
+  },
+  "matera_redonda": {
+   "nombre": "Matera de listones",
+   "categoria": "Elemento de la locación",
+   "descripcion": "Matera redonda de listones encalados, con ruedas, sembrada con palma rapis y filodendro.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 0,95 m de diámetro · ≈ 1,0 m de alto (≈ 2 m con la planta)",
+     "estado": "estimado"
+    },
+    {
+     "k": "Cantidad en el salón",
+     "v": "7",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Propiedad",
+     "v": "De la locación",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico; medidas estimadas desde las fotos",
+   "fotos": [
+    "matera-1",
+    "matera-2"
+   ]
+  },
+  "mesa_coctel": {
+   "nombre": "Mesa coctelera alta",
+   "categoria": "Mobiliario",
+   "descripcion": "Mesa alta con base de alambre y cubierta de madera envejecida. Mismo modelo de Green House.",
+   "campos": [
+    {
+     "k": "Medidas (L × A × H)",
+     "v": "0,70 × 0,70 × 1,00 m",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Cantidad disponible",
+     "v": "5",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "mismo modelo paramétrico de Green House",
+   "fotos": [
+    "coctel-lago",
+    "deck-coctel"
+   ]
+  },
+  "silla_coctel": {
+   "nombre": "Silla coctelera",
+   "categoria": "Mobiliario",
+   "descripcion": "Silla alta de alambre. Mismo modelo de Green House; en Marrakech se ve en verde muy oscuro.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "42 × 37 cm · alto 1,10 m · asiento a 70 cm (medidas de Green House)",
+     "estado": "estimado"
+    },
+    {
+     "k": "Cantidad disponible",
+     "v": "20",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "mismo modelo paramétrico de Green House",
+   "fotos": [
+    "coctel-lago",
+    "deck-coctel"
+   ]
+  },
+  "suite_sofa": {
+   "nombre": "Sofá de lino",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Sofá de madera clara con cojín de lino crudo y cojines en salvia y terracota.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 2,20 × 0,85 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-sala"
+   ]
+  },
+  "suite_mesa_centro": {
+   "nombre": "Mesa de centro ovalada",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Cubierta de vidrio ahumado sobre base de aros metálicos.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 1,05 × 0,75 × 0,45 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-sala"
+   ]
+  },
+  "suite_tocador": {
+   "nombre": "Tocador",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Banco de carpintero en madera gris blanqueada, con cajones y entrepaño, espejo grande de muro, lámpara de pie de piedra y dos estrellas decorativas.",
+   "campos": [
+    {
+     "k": "Medidas del banco",
+     "v": "≈ 2,00 × 0,65 × 0,85 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Espejo",
+     "v": "≈ 1,60 × 1,05 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-tocador",
+    "suite-vista"
+   ]
+  },
+  "suite_butaco": {
+   "nombre": "Butaco alto floral",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Butaco tapizado en tela floral rosa con tachas y patas de madera, para el tocador.",
+   "campos": [
+    {
+     "k": "Altura del asiento",
+     "v": "≈ 0,65 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-tocador"
+   ]
+  },
+  "suite_banco": {
+   "nombre": "Banco Luis XV",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Banco pequeño tapizado en gris con patas talladas.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 0,50 × 0,40 × 0,47 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-tocador"
+   ]
+  },
+  "suite_silla": {
+   "nombre": "Silla floral oscura",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Silla de respaldo curvo tapizada en floral gris oscuro.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "Por confirmar",
+     "estado": "pendiente"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-vista"
+   ]
+  },
+  "suite_espejo": {
+   "nombre": "Espejo antiguo",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Espejo de cuerpo entero por paños, con acabado envejecido, apoyado contra el muro.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 1,00 × 1,90 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-espejo",
+    "suite-sala"
+   ]
+  },
+  "suite_planta": {
+   "nombre": "Caucho en matera",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Ficus elastica en matera gris con rayas.",
+   "campos": [
+    {
+     "k": "Altura",
+     "v": "≈ 1,90 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-sala"
+   ]
+  },
+  "suite_macrame": {
+   "nombre": "Lámparas de macramé",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Dos lámparas colgantes de macramé con flecos en capas.",
+   "campos": [
+    {
+     "k": "Cantidad",
+     "v": "2",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-sala"
+   ]
+  },
+  "suite_ventilador": {
+   "nombre": "Ventilador de techo",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Ventilador negro con tres aspas de madera, bajo la claraboya.",
+   "campos": [
+    {
+     "k": "Cantidad",
+     "v": "1",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-vista"
+   ]
+  },
+  "suite_puerta": {
+   "nombre": "Puerta del baño",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Puerta de tablas claras con marco de lámina oxidada y pletina con remaches.",
+   "campos": [
+    {
+     "k": "Medidas",
+     "v": "≈ 1,00 × 2,20 m",
+     "estado": "estimado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-puerta"
+   ]
+  },
+  "suite_bano": {
+   "nombre": "Baño de la suite",
+   "categoria": "Suite de la novia · elemento de la locación",
+   "descripcion": "Baño privado: mueble antiguo de nogal con lavamanos de latón y espejo, sanitario, cuadros de agave, dispensadores y ventana con celosía.",
+   "campos": [
+    {
+     "k": "Medidas interiores",
+     "v": "≈ 1,8 × 2,6 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Piso",
+     "v": "Baldosa hidráulica azul y crema",
+     "estado": "confirmado"
+    }
+   ],
+   "modelo3d": "paramétrico, medidas estimadas desde las fotos",
+   "fotos": [
+    "suite-lavamanos",
+    "suite-sanitario"
+   ]
+  }
+ },
+ "espacios": {
+  "MK-ESP-SALON": {
+   "nombre": "Salón",
+   "resumen": "Carpa de cuatro mástiles con vidrieras en todo el perímetro. Centro en madera y extremos en concreto.",
+   "destacados": [
+    "Hasta 200 personas",
+    "≈ 35,7 × 17,3 m",
+    "Mástiles de 8,8 m"
+   ],
+   "fotos": [
+    "mesas-dia",
+    "mesas-noche",
+    "salon-dia",
+    "salon-noche",
+    "techo-carpa",
+    "postres"
+   ],
+   "campos": [
+    {
+     "k": "Capacidad",
+     "v": "Hasta 200 personas",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Área",
+     "v": "540 m²",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Medidas",
+     "v": "≈ 35,7 × 17,3 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Altura en los mástiles centrales",
+     "v": "≈ 8,8 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Altura del borde (vidrieras)",
+     "v": "≈ 2,4 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Piso",
+     "v": "Madera en el centro · concreto en los extremos",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Montaje mostrado",
+     "v": "16 mesas de 10 + 5 mesas de 8 = 200 puestos",
+     "estado": "confirmado"
+    }
+   ]
+  },
+  "MK-ESP-BAR": {
+   "nombre": "Bar redondo",
+   "resumen": "Barra circular. Se monta en el centro del salón o bajo la pérgola del cóctel.",
+   "destacados": [
+    "Ø 4 m",
+    "Alto 1,20 m"
+   ],
+   "fotos": [
+    "bar-coctel",
+    "bar-salon",
+    "bar-redondo"
+   ],
+   "campos": [
+    {
+     "k": "Ubicación",
+     "v": "Centro del salón",
+     "estado": "confirmado"
+    }
+   ]
+  },
+  "MK-ESP-PISTA": {
+   "nombre": "Pista",
+   "resumen": "Zona de baile entre el bar y la tarima. Su tamaño y acabado los define producción en cada evento.",
+   "destacados": [
+    "La define producción"
+   ],
+   "fotos": [
+    "pista",
+    "salon-noche"
+   ],
+   "campos": [
+    {
+     "k": "Medidas de referencia",
+     "v": "≈ 5,7 × 5,0 m",
+     "estado": "estimado"
+    }
+   ]
+  },
+  "MK-ESP-TARIMA": {
+   "nombre": "Tarima",
+   "resumen": "Zona para tarima en el extremo de concreto, opuesto al deck. La define producción en cada evento.",
+   "destacados": [
+    "La define producción"
+   ],
+   "fotos": [
+    "carpa-lateral"
+   ],
+   "campos": [
+    {
+     "k": "Medidas de referencia",
+     "v": "≈ 5,0 × 7,2 m",
+     "estado": "estimado"
+    }
+   ]
+  },
+  "MK-ESP-DECK": {
+   "nombre": "Deck de cóctel",
+   "resumen": "Deck de madera bajo pérgola de eucalipto, frente al lago. Por aquí llegan los invitados al cóctel y luego pasan al salón.",
+   "destacados": [
+    "300 m²",
+    "5 mesas cocteleras"
+   ],
+   "fotos": [
+    "coctel-lago",
+    "deck-coctel",
+    "bar-coctel",
+    "sala-lago",
+    "sendero"
+   ],
+   "campos": [
+    {
+     "k": "Área",
+     "v": "300 m²",
+     "estado": "confirmado"
+    }
+   ]
+  },
+  "MK-ESP-CEREMONIA": {
+   "nombre": "Ceremonia frente al lago",
+   "resumen": "La ceremonia se monta en el prado, frente al lago, junto al cóctel. El montaje (altar, bancas, tapetes y flores) lo define producción en cada evento.",
+   "destacados": [
+    "Vista al lago",
+    "Junto al cóctel",
+    "La define producción"
+   ],
+   "fotos": [
+    "ceremonia-2",
+    "ceremonia-1",
+    "sala-lago"
+   ],
+   "campos": [
+    {
+     "k": "Ubicación",
+     "v": "Prado frente al lago, junto al deck",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Capacidad",
+     "v": "Por confirmar",
+     "estado": "pendiente"
+    },
+    {
+     "k": "Área de referencia",
+     "v": "≈ 16 × 11 m",
+     "estado": "estimado"
+    }
+   ]
+  },
+  "MK-ESP-SUITE": {
+   "nombre": "Suite de la novia",
+   "resumen": "Suite privada junto al cóctel, con baño propio y deck bajo pérgola. Sala, tocador con espejo grande y piso de baldosa hidráulica.",
+   "destacados": [
+    "Baño privado",
+    "Deck propio con pérgola",
+    "≈ 17 m² + baño"
+   ],
+   "fotos": [
+    "suite-vista",
+    "suite-sala",
+    "suite-tocador",
+    "suite-espejo",
+    "suite-lavamanos",
+    "suite-deck"
+   ],
+   "campos": [
+    {
+     "k": "Área de la sala",
+     "v": "≈ 4,8 × 3,6 m (≈ 17 m²)",
+     "estado": "estimado"
+    },
+    {
+     "k": "Baño",
+     "v": "≈ 1,8 × 2,6 m",
+     "estado": "estimado"
+    },
+    {
+     "k": "Altura",
+     "v": "≈ 3,4 m en muros, cubierta a dos aguas",
+     "estado": "estimado"
+    },
+    {
+     "k": "Piso",
+     "v": "Baldosa hidráulica azul y crema",
+     "estado": "confirmado"
+    },
+    {
+     "k": "Acceso",
+     "v": "Puertas corredizas de vidrio desde el deck de la suite",
+     "estado": "confirmado"
+    }
+   ]
+  }
+ }
+}
