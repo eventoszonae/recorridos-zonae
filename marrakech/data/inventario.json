@@ -38,7 +38,7 @@
    "Mobiliario para 200 personas (16 mesas de 10, 6 mesas de 8, 200 sillas)",
    "Bar redondo",
    "Mesa decorativa",
-   "5 mesas cocteleras altas con 20 sillas (mismo modelo de Green House)",
+   "6 mesas cocteleras altas con 20 sillas (mismo modelo de Green House)",
    "Deck de cóctel bajo pérgola"
   ],
   "no_incluye": null,
@@ -212,7 +212,7 @@
     },
     {
      "k": "Cantidad disponible",
-     "v": "5",
+     "v": "6",
      "estado": "confirmado"
     }
    ],
@@ -548,7 +548,7 @@
    "resumen": "Deck de madera bajo pérgola de eucalipto, frente al lago. Por aquí llegan los invitados al cóctel y luego pasan al salón.",
    "destacados": [
     "300 m²",
-    "5 mesas cocteleras"
+    "6 mesas cocteleras"
    ],
    "fotos": [
     "coctel-lago",
